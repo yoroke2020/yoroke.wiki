@@ -10,4 +10,15 @@
 * Selected CardView Yellow BorderLine 개발 완료 (00.02.02)
 * Page Loading 완료 (00.02.02)
 * 00.02.21 완료
+## 2021/4/26 - 2021/5/3
+### ddjddd
+* AppBar 통합
+* MyPage 시작
+### choibo
+* 00.01.09 완료
+* Home Main에서 YrkListView variable 삭제 및 수정
+### mcdaniel13
+* 00.02.21 완료 (사진 로드) 
+* 00.02.27 시작
+
 
