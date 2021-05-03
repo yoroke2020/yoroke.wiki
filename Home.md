@@ -20,5 +20,10 @@
 ### mcdaniel13
 * 00.02.21 완료 (사진 로드) 
 * 00.02.27 시작
-
-
+## 2021/5/3 - 2021/5/10
+### ddjddd
+* 마이페이지 완료
+### choibo
+* 홈 전체적으로 reformatting & upgrade
+### mcdaniel13
+* Post & PostCreate 완료
