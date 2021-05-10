@@ -36,4 +36,7 @@
 * Data - json (Post, ListItem, Comment, etc), Navigator (RootPageItem, SubPageItem, etc) 및 Navigator 4개, REST API Front logic
 ### mcdaniel13
 * Find 진행
+#### 추후
+* App Logic/Model/View 분리 -> 추후
+
 
