@@ -27,3 +27,13 @@
 * 홈 전체적으로 reformatting & upgrade
 ### mcdaniel13
 * Post & PostCreate 완료
+## 2021/5/10 - 2021/5/17
+### ddjddd
+* 마이페이지 완료
+* UI 세세한 이미지 확인 (Padding, 사이즈 (화면 사이즈에 따른 크키 조정 등))  
+### choibo
+* 홈/서치 완료
+* Data - json (Post, ListItem, Comment, etc), Navigator (RootPageItem, SubPageItem, etc) 및 Navigator 4개, REST API Front logic
+### mcdaniel13
+* Find 진행
+
