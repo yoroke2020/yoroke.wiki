@@ -36,7 +36,19 @@
 * Data - json (Post, ListItem, Comment, etc), Navigator (RootPageItem, SubPageItem, etc) 및 Navigator 4개, REST API Front logic
 ### mcdaniel13
 * Find 진행
-#### 추후
-* App Logic/Model/View 분리 -> 추후
-
-
+## 2021/5/24 - 2021/5/31
+### ddjddd
+* Navigator 정리 
+** SubPageItem RootPageItem 합칠수 있는지?
+** 공통부분만 onPushNavigator로 관리
+** 페이지 자체에서 Navigator.push 및 Navigator.pop으로 페이지 관리
+** 참고 - PostFacilityReview 관련 코드 
+* UI 세세한 이미지 확인 (Padding, 사이즈 (화면 사이즈에 따른 크키 조정 등))  
+### choibo
+* 홈 Block, Model 예제 코드
+* API 설계
+* RequestContext, Rest API Post Body 구조 설계
+### mcdaniel13
+* Django 프로젝트 생성
+* UI 수정 및 추가된 부분 수정
+* Front-end 공통 logical method interface 분리 (ex) loadfromAsset, reload, update) -> Back-end가 어느정도 개발이 된 후 진행
