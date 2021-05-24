@@ -51,4 +51,5 @@
 ### mcdaniel13
 * Django 프로젝트 생성
 * UI 수정 및 추가된 부분 수정
-* Front-end 공통 logical method interface 분리 (ex) loadfromAsset, reload, update) -> Back-end가 어느정도 개발이 된 후 진행
+* Front-end 공통 logical method interface 분리 (ex) loadfromAsset, reload, update)
+  * Back-end가 어느정도 개발이 된 후 진행
