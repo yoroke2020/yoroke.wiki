@@ -39,7 +39,7 @@
 ## 2021/5/24 - 2021/5/31
 ### ddjddd
 * Navigator 정리 
-** SubPageItem RootPageItem 합칠수 있는지?
+:* SubPageItem RootPageItem 합칠수 있는지?
 ** 공통부분만 onPushNavigator로 관리
 ** 페이지 자체에서 Navigator.push 및 Navigator.pop으로 페이지 관리
 ** 참고 - PostFacilityReview 관련 코드 
