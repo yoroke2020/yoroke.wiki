@@ -44,12 +44,16 @@
   * 페이지 자체에서 Navigator.push 및 Navigator.pop으로 페이지 관리
   * 참고 - PostFacilityReview 관련 코드 
 * UI 세세한 이미지 확인 (Padding, 사이즈 (화면 사이즈에 따른 크키 조정 등))  
+* (추가) Image Cropping Widget 개발
 ### choibo
 * 홈 Block, Model 예제 코드
 * API 설계
 * RequestContext, Rest API Post Body 구조 설계
+* (추가) Flutter Firebase Setting
+* (추가) iOS Naver Map/ Gallery GridView 동작 확인
 ### mcdaniel13
-* Django 프로젝트 생성
 * UI 수정 및 추가된 부분 수정
 * Front-end 공통 logical method interface 분리 (ex) loadfromAsset, reload, update)
   * Back-end가 어느정도 개발이 된 후 진행
+* (추가) Firebase 사용법 검토
+* (추가) 프로필 사진 변경 로직 구현
