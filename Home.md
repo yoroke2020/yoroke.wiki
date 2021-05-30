@@ -51,6 +51,7 @@
 * RequestContext, Rest API Post Body 구조 설계
 * (추가) Flutter Firebase Setting
 * (추가) iOS Naver Map/ Gallery GridView 동작 확인
+  * Gallery GridView: No windows have a root view controller, cannot save application state
 ### mcdaniel13
 * UI 수정 및 추가된 부분 수정
 * Front-end 공통 logical method interface 분리 (ex) loadfromAsset, reload, update)
