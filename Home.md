@@ -58,3 +58,16 @@
   * Back-end가 어느정도 개발이 된 후 진행
 * (추가) Firebase 사용법 검토
 * (추가) 프로필 사진 변경 로직 구현
+## 2021/5/31 - 2021/6/7
+### ddjddd
+* Navigator 정리 
+  * SubPage, RootPage, PageItem 삭제 및 Navigator 통합
+* Image Cropper 개발
+* Geolocator 개발
+### choibo
+* iOS Gallery GridView 동작 확인
+* Android Firbase set up
+* Home Model & Block 적용
+### mcdaniel13
+* Board Model & Block 적용
+* Find Model & Block 적용
