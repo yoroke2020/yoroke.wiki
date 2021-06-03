@@ -65,6 +65,10 @@
 * Image Cropper 개발
 * Geolocator 개발
 ### choibo
+* home refresh
+* screen: stateful > state
+  * setblock, initBlock, updateBlock
+* subpage item -> block type으로 대체~~
 * iOS Gallery GridView 동작 확인
 * Android Firbase set up
 * Home Model & Block 적용
