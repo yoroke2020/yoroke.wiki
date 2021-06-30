@@ -75,3 +75,33 @@
 ### mcdaniel13
 * Board Model & Block 적용
 * Find Model & Block 적용
+## 2021/6/30 - 2021/7/5
+### ddjddd
+* post, postCreate
+  * model/block 구조 만들기
+### choibo
+* 커뮤니티
+### mcdaniel13
+* navigator, appbar, bottomNavi, floating action btn
+### block/model
+```
+"status": "200",
+    "message": "success",
+    "type": "BoardMain",
+    "title": "게시판",
+    "body": [
+      {
+        "@type": "appbar",
+        "blocks": [
+          {
+            "@type": "appbarnormal",
+            "items": [
+              {
+                "@category": "community",
+                "title": "커뮤니티",
+                "search": "true",
+                "noti": "true"
+              }
+            ]
+          },
+```
