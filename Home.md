@@ -105,3 +105,11 @@
             ]
           },
 ```
+## 2021/7/5 - 2021/7/12
+### ddjddd
+* post, postCreate
+  * model/block 구조 만들기 finish
+### choibo
+* 커뮤니티 finish
+### mcdaniel13
+* navigator, appbar, bottomNavi, floating action btn finish
