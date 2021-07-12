@@ -113,3 +113,16 @@
 * 커뮤니티 finish
 ### mcdaniel13
 * navigator, appbar, bottomNavi, floating action btn finish
+## 2021/7/5 - 2021/7/12
+### ddjddd
+* frontend REST API call example implementation
+  * post & postCreate models
+  * community models
+### choibo
+* flutter community refresh indicator with tabbarview implemetation
+* reformat flutter package 
+  * remove v2 dart classes
+  * reformat directories 
+### mcdaniel13
+* django backend server example implemetation
+  * django with noSql
